@@ -1,0 +1,32 @@
+.services-container {
+  text-align: center;
+  color: white;
+  background-color: #0d1123;
+  padding: 50px;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.service-card {
+  background: #18224a;
+  color: #89b4ff;
+  text-decoration: none;
+  padding: 40px;
+  border-radius: 20px;
+  width: 200px;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  font-size: 1.2rem;
+}
+
+.service-card:hover {
+  background-color: #3268ff;
+  color: white;
+  transform: scale(1.05);
+}

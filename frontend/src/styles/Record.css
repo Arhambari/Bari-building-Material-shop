@@ -1,0 +1,82 @@
+.record-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+}
+
+.record-box {
+  background: rgba(30, 41, 59, 0.9);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.6);
+  width: 90%;
+  max-width: 900px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.record-box h1, .record-box h2, .record-box h3 {
+  color: #60a5fa;
+  text-shadow: 0 0 10px rgba(96, 165, 250, 0.8);
+  margin-bottom: 15px;
+}
+
+.record-box input {
+  width: 40%;
+  padding: 10px;
+  margin: 8px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 2px solid #3b82f6;
+  outline: none;
+  background: rgba(15, 23, 42, 0.8);
+  color: #e0e7ff;
+  text-align: center;
+}
+
+.product-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.product-row input {
+  width: 150px;
+}
+
+.product-row button {
+  background-color: crimson;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(90deg, #1e3a8a, #3b82f6);
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.7);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(96, 165, 250, 1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse
+}

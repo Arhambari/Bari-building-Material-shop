@@ -1,0 +1,17 @@
+.about-container {
+  padding: 50px;
+  color: white;
+  text-align: center;
+  background-color: #0d1123;
+}
+
+.about-container h1 {
+  color: #66a3ff;
+  margin-bottom: 20px;
+}
+
+.about-container p {
+  max-width: 700px;
+  margin: 10px auto;
+  line-height: 1.8;
+}

@@ -1,0 +1,67 @@
+.billing-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 25px;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  background-color: rgb(27, 31, 85);
+}
+
+.billing-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+.billing-form .form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.billing-form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.billing-form input {
+  padding: 8px 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.product-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.add-btn,
+.remove-btn,
+.submit-btn {
+  padding: 8px 15px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: black;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.remove-btn {
+  background-color: #dc3545;
+}
+
+.add-btn:hover,
+.remove-btn:hover,
+.submit-btn:hover {
+  opacity: 0.9;
+}
+
+h3 {
+  margin-top: 15px;
+  text-align: left;
+}
